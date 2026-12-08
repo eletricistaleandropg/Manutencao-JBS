@@ -1,8 +1,8 @@
 // Escala JBS — Service Worker oficial
-// Versão 1.7
+// Versão 1.8
 // Atualização do cache e funcionamento offline.
 
-const CACHE = 'escala-jbs-oficial-v1-7-0';
+const CACHE = 'escala-jbs-oficial-v1-8-0';
 const SCOPE = self.registration.scope;
 const APP = new URL('./index.html', SCOPE).href;
 
