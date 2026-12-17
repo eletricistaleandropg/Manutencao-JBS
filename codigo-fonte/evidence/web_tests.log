@@ -1,0 +1,101 @@
+OK: Primeira abertura offline: escala alternada e calendário sem equipes
+OK: Verificação automática iniciada após a abertura
+OK: Verificação automática sem atualização não altera a interface
+OK: Tema automático escuro
+OK: Seleção e rótulo N1
+OK: Ciclo de 84 dias N1 (inclusive antes da referência)
+OK: Seleção e rótulo D1
+OK: Ciclo de 84 dias D1 (inclusive antes da referência)
+OK: Seleção e rótulo N2
+OK: Ciclo de 84 dias N2 (inclusive antes da referência)
+OK: Seleção e rótulo D2
+OK: Ciclo de 84 dias D2 (inclusive antes da referência)
+OK: Horário noturno: 18:00–06:00 dia seguinte
+OK: Consulta de folga
+OK: Todas equipes: D2/N2 e nome personalizado
+OK: Cor personalizada no calendário
+OK: Tema manual claro
+OK: Tema manual escuro
+OK: Botão de atualização: callback simulado e desbloqueio
+OK: Botão solicita verificação manual
+OK: Resultado manual: Nenhuma atualização APK publicada. Versão instalada: 2.1.
+OK: Resultado manual: Não foi possível conectar ao servidor de atualizações.
+OK: Resultado manual: O servidor de atualizações está limitando as consultas.
+OK: Botão de download somente quando existe APK mais recente
+OK: Download chama ponte nativa
+OK: Atualização automática disponível deixa botão no painel
+OK: Resultado sem atualização remove botão antigo
+OK: Validação de referência não sábado
+OK: Compartilhamento: comando de envio do APK chamado pela interface
+OK: Impressão: chamada à ponte Android
+OK: PDF de calendário renderizado no Chromium
+OK: Configuração enviada à persistência nativa
+OK: Nova sessão sem histórico restaura equipe, nome e tema através da ponte
+OK: Horário, cor e referência restaurados
+OK: Migração 2.0.2 sem chave nova mantém equipe configurada
+OK: Filtro all gravado sem alterar a configuração
+OK: Reabertura mantém filtro Todas
+OK: Filtro 3 gravado sem alterar a configuração
+OK: Reabertura mantém filtro D2
+OK: Filtro 2 gravado sem alterar a configuração
+OK: Reabertura mantém filtro N2 - Leandro
+OK: Filtro 0 gravado sem alterar a configuração
+OK: Reabertura mantém filtro N1
+OK: Filtro 1 gravado sem alterar a configuração
+OK: Reabertura mantém filtro D1
+OK: Filtro inválido retorna à equipe configurada
+OK: Busca mês/ano: fevereiro bissexto
+OK: Próximo mês
+OK: Mês anterior
+OK: Botão Hoje
+OK: Ciclo 2x2 equipe 1, 28 dias
+OK: Ciclo 2x2 equipe 2, 28 dias
+OK: Ciclo 2x2 equipe 3, 28 dias
+OK: Ciclo 2x2 equipe 4, 28 dias
+OK: Ciclo 12x36 equipe 1, 28 dias
+OK: Ciclo 12x36 equipe 2, 28 dias
+OK: Ciclo 12x36 equipe 3, 28 dias
+OK: Ciclo 12x36 equipe 4, 28 dias
+OK: Saída calculada automaticamente 17:00–05:00
+OK: Cancelamento de restauração preserva configuração
+OK: Restauração retorna ao padrão aprovado
+OK: Restaurar padrão redefine filtro persistido
+OK: Sem erros JavaScript em todos os fluxos
+OK: Comparação de pixels PWA 2.0 x tela APK, abertura (390×844): idêntica
+OK: Nome integral "Leandro" em 320px (equipe individual)
+OK: Nome integral "Leandro" em 320px (todas as equipes)
+OK: Nome integral "Ricardo Piacentini" em 320px (equipe individual)
+OK: Nome integral "Ricardo Piacentini" em 320px (todas as equipes)
+OK: Nome integral "LeandroPachecoGonçalves" em 320px (equipe individual)
+OK: Nome integral "LeandroPachecoGonçalves" em 320px (todas as equipes)
+OK: Rótulo N2 não alterado em 320px
+OK: Nome integral "Leandro" em 360px (equipe individual)
+OK: Nome integral "Leandro" em 360px (todas as equipes)
+OK: Nome integral "Ricardo Piacentini" em 360px (equipe individual)
+OK: Nome integral "Ricardo Piacentini" em 360px (todas as equipes)
+OK: Nome integral "LeandroPachecoGonçalves" em 360px (equipe individual)
+OK: Nome integral "LeandroPachecoGonçalves" em 360px (todas as equipes)
+OK: Rótulo N2 não alterado em 360px
+OK: Nome integral "Leandro" em 390px (equipe individual)
+OK: Nome integral "Leandro" em 390px (todas as equipes)
+OK: Nome integral "Ricardo Piacentini" em 390px (equipe individual)
+OK: Nome integral "Ricardo Piacentini" em 390px (todas as equipes)
+OK: Nome integral "LeandroPachecoGonçalves" em 390px (equipe individual)
+OK: Nome integral "LeandroPachecoGonçalves" em 390px (todas as equipes)
+OK: Rótulo N2 não alterado em 390px
+OK: Nome integral "Leandro" em 412px (equipe individual)
+OK: Nome integral "Leandro" em 412px (todas as equipes)
+OK: Nome integral "Ricardo Piacentini" em 412px (equipe individual)
+OK: Nome integral "Ricardo Piacentini" em 412px (todas as equipes)
+OK: Nome integral "LeandroPachecoGonçalves" em 412px (equipe individual)
+OK: Nome integral "LeandroPachecoGonçalves" em 412px (todas as equipes)
+OK: Rótulo N2 não alterado em 412px
+OK: Nome integral "Leandro" em 480px (equipe individual)
+OK: Nome integral "Leandro" em 480px (todas as equipes)
+OK: Nome integral "Ricardo Piacentini" em 480px (equipe individual)
+OK: Nome integral "Ricardo Piacentini" em 480px (todas as equipes)
+OK: Nome integral "LeandroPachecoGonçalves" em 480px (equipe individual)
+OK: Nome integral "LeandroPachecoGonçalves" em 480px (todas as equipes)
+OK: Rótulo N2 não alterado em 480px
+OK: Redimensionamento de 360 para 320 px mantém o nome inteiro
+100 verificações aprovadas.

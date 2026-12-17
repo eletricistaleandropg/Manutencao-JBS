@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="br.com.manutencaojbs.escala.tests" android:versionCode="1" android:versionName="1.0">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+  <application android:label="Escala JBS Testes"/>
+  <instrumentation android:name=".SmokeTests" android:targetPackage="br.com.manutencaojbs.escala.offline" android:functionalTest="true" android:handleProfiling="false"/>
+</manifest>

@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Escala JBS Android, O=Escala JBS, C=BR
+Signer #1 certificate SHA-256 digest: c2e4722f8a3a7d05019cd9c3aed76740b31410be02fe0e79235c0f02c5b8c33d
+Signer #1 certificate SHA-1 digest: f364027d3b794fe86f60772c84d7b44e02797671
+Signer #1 certificate MD5 digest: 80489fc3a6bd5ae54c86b153d52af168
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 0e03d20748be81bd068477669add6ca07e3bfa70d8e353a95d544c864a98d1fa
+Signer #1 public key SHA-1 digest: dca105986a935235779b0e359aac3637eaa7ed34
+Signer #1 public key MD5 digest: b3752a570418369a55122d7a23c461e0

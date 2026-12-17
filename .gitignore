@@ -1,0 +1,16 @@
+# Nunca versionar chaves privadas, senhas, ou configurações locais.
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
+*.key
+senha.txt
+.env
+.env.*
+keybackup/
+local.properties
+build/
+sdk/
+__pycache__/
+*.pyc

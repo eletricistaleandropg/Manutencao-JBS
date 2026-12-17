@@ -1,0 +1,27 @@
+OK: Resposta real GitHub: versões PWA não confundidas com APK
+OK: Catálogo vazio
+OK: Tag V1.8 maiúscula sem falso erro
+OK: PWA com tag maior não é APK
+OK: Release APK sem anexo não anuncia atualização
+OK: Rascunho ignorado
+OK: Pré-lançamento ignorado
+OK: Versão instalada é atual
+OK: Não oferece downgrade
+OK: 2.1 e 2.1.0 equivalentes
+OK: Prefixo APK-V maiúsculo válido e link direto com espaço codificado
+OK: Maior versão numérica, não ordenação textual
+OK: Ignora lançamentos inválidos e escolhe o APK válido
+OK: Bloqueia download externo ao GitHub oficial
+OK: Bloqueia HTTP
+OK: Bloqueia outro repositório
+OK: Bloqueia tag divergente
+OK: Bloqueia nome divergente
+OK: Bloqueia query inesperada
+OK: Aceita nome sanitizado pelo GitHub
+OK: Anexo incompleto ignorado
+OK: Dois APKs ambíguos não oferecidos
+OK: ZIP de backup não interfere no download APK
+OK: Limitação API diferenciada de erro de internet
+OK: Erro do servidor identificado
+OK: Resposta malformada diferenciada
+26 verificações do catálogo aprovadas.

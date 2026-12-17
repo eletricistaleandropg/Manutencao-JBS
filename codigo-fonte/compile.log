@@ -1,0 +1,43 @@
+----------
+1. WARNING in /workspace/scratch/2157e259ceb3/patch21/appsrc/java/br/com/manutencaojbs/escala/offline/MainActivity.java (at line 55)
+	settings.setAllowFileAccessFromFileURLs(false);
+	         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method setAllowFileAccessFromFileURLs(boolean) from the type WebSettings is deprecated
+----------
+2. WARNING in /workspace/scratch/2157e259ceb3/patch21/appsrc/java/br/com/manutencaojbs/escala/offline/MainActivity.java (at line 56)
+	settings.setAllowUniversalAccessFromFileURLs(false);
+	         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method setAllowUniversalAccessFromFileURLs(boolean) from the type WebSettings is deprecated
+----------
+3. WARNING in /workspace/scratch/2157e259ceb3/patch21/appsrc/java/br/com/manutencaojbs/escala/offline/MainActivity.java (at line 130)
+	getWindow().setStatusBarColor(bar);
+	            ^^^^^^^^^^^^^^^^^^^^^^
+The method setStatusBarColor(int) from the type Window is deprecated
+----------
+4. WARNING in /workspace/scratch/2157e259ceb3/patch21/appsrc/java/br/com/manutencaojbs/escala/offline/MainActivity.java (at line 131)
+	getWindow().setNavigationBarColor(bar);
+	            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method setNavigationBarColor(int) from the type Window is deprecated
+----------
+5. WARNING in /workspace/scratch/2157e259ceb3/patch21/appsrc/java/br/com/manutencaojbs/escala/offline/MainActivity.java (at line 132)
+	int flags = getWindow().getDecorView().getSystemUiVisibility();
+	                                       ^^^^^^^^^^^^^^^^^^^^^^^
+The method getSystemUiVisibility() from the type View is deprecated
+----------
+6. WARNING in /workspace/scratch/2157e259ceb3/patch21/appsrc/java/br/com/manutencaojbs/escala/offline/MainActivity.java (at line 133)
+	int mask = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+	                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The field View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR is deprecated
+----------
+7. WARNING in /workspace/scratch/2157e259ceb3/patch21/appsrc/java/br/com/manutencaojbs/escala/offline/MainActivity.java (at line 133)
+	int mask = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+	                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The field View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR is deprecated
+----------
+8. WARNING in /workspace/scratch/2157e259ceb3/patch21/appsrc/java/br/com/manutencaojbs/escala/offline/MainActivity.java (at line 134)
+	getWindow().getDecorView().setSystemUiVisibility(light ? flags|mask : flags&~mask);
+	                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method setSystemUiVisibility(int) from the type View is deprecated
+----------
+8 problems (8 warnings)
+APK alinhado e preparado, falta assinar.
