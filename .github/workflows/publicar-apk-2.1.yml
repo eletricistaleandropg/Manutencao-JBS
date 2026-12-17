@@ -1,0 +1,74 @@
+name: Publicar APK oficial Escala JBS 2.1
+
+on:
+  push:
+    branches:
+      - publicar-escala-jbs-apk-2.1
+    paths:
+      - '.github/workflows/publicar-apk-2.1.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-apk-2.1
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: eletricistaleandropg/Manutencao-JBS
+      TAG: apk-2.1
+      APK_SHA256: ad4f847ea9f6044cbf02803439507fa839aabe2608924e5d8a7082180be692a4
+    steps:
+      - name: Baixar APK original assinado e verificar integridade
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/escala-release"
+          curl --fail --location --silent --show-error --retry 3 \
+            'https://raw.githubusercontent.com/eletricistaleandropg/Manutencao-JBS/71cf60e684f15ddadfad18ce83758f06f0103338/arquivos/Escala%20JBS.apk' \
+            -o "$RUNNER_TEMP/escala-release/Escala JBS.apk"
+          printf '%s  %s\n' "$APK_SHA256" "$RUNNER_TEMP/escala-release/Escala JBS.apk" | sha256sum --check
+      - name: Preparar release Android sem alterar a release PWA
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Já existe uma release ou rascunho com esta tag. Não sobrescrever."
+            exit 1
+          fi
+          cat > "$RUNNER_TEMP/escala-release/notas.md" <<'EOF'
+          Versão oficial 2.1 do aplicativo Escala JBS para Android.
+
+          - Guarda a equipe selecionada no calendário.
+          - Compartilha o APK diretamente.
+          - Verifica novas versões automaticamente e manualmente.
+          - Preserva o funcionamento offline e as configurações.
+
+          **Instalação:** baixe o único arquivo APK, abra-o e confirme a instalação. Se o Android solicitar, autorize a fonte usada para baixar o arquivo. Para atualizar, instale por cima da versão anterior, sem desinstalar.
+
+          O PWA permanece independente e inalterado.
+          EOF
+          gh release create "$TAG" "$RUNNER_TEMP/escala-release/Escala JBS.apk#Escala JBS.apk" \
+            --target 71cf60e684f15ddadfad18ce83758f06f0103338 \
+            --title 'Escala JBS 2.1 — Android' \
+            --notes-file "$RUNNER_TEMP/escala-release/notas.md" \
+            --latest=false --draft
+      - name: Verificar anexo publicado antes de oficializar
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh release view "$TAG" --json assets --jq '.assets | length')" = "1"
+          test "$(gh release view "$TAG" --json assets --jq '.assets[0].size')" = "922254"
+          mkdir -p "$RUNNER_TEMP/escala-release/validacao"
+          gh release download "$TAG" --pattern '*.apk' --dir "$RUNNER_TEMP/escala-release/validacao"
+          shopt -s nullglob
+          files=("$RUNNER_TEMP"/escala-release/validacao/*.apk)
+          test "${#files[@]}" = 1
+          printf '%s  %s\n' "$APK_SHA256" "${files[0]}" | sha256sum --check
+          gh release edit "$TAG" --draft=false --prerelease=false --latest=false
+          gh release view "$TAG" --json tagName,isDraft,isPrerelease,assets,url
