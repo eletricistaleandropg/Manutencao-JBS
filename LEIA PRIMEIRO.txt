@@ -1,0 +1,13 @@
+ESCALA JBS 2.3 — BACKUP OFICIAL (22/12/2026)
+
+01_APK: APK oficial assinado e ZIP de instalação. Instale por cima da versão oficial anterior, sem desinstalar.
+02_Codigo_Fonte: fonte Android, fonte PWA, scripts de compilação, testes e logs.
+03_PWA: versão completa para publicar com os mesmos arquivos, manifesto e ícones. Preserve o mesmo endereço e as chaves de armazenamento para manter os dados.
+04_Recuperacao: instruções de reconstrução e identificação da publicação.
+
+GitHub: https://github.com/eletricistaleandropg/Manutencao-JBS/tree/backup-escala-jbs-v2.3-final
+Release Android: https://github.com/eletricistaleandropg/Manutencao-JBS/releases/tag/apk-v2.3
+PWA: https://is.gd/EscalaJBS
+
+Este backup distribuível NÃO contém a chave privada, senha da assinatura, SDK ou dados pessoais de usuários. Guarde a cópia privada completa separadamente.
+Os dados de Meu Ponto, escala personalizada, férias e observações de cada aparelho não fazem parte do backup de desenvolvimento. Para salvar esses dados, use Configurações > Backup dos dados > Exportar backup no próprio aplicativo.
